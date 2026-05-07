@@ -1,0 +1,61 @@
+/**
+ * Mock tanker directory data – tankers with their owners.
+ * Replace with API or context when backend is ready.
+ */
+export const TANKER_DIRECTORY = [
+  {
+    id: 'TNK-001',
+    registrationNumber: 'REG-TNK-001',
+    plateNumber: 'PHC 123 XY',
+    capacity: '33,000 L',
+    status: 'active',
+    ownerId: 'OWN-001',
+    ownerName: 'GRA Filling Station Ltd',
+    ownerPhone: '+234 802 345 6789',
+    ownerEmail: 'contact@grastation.com',
+  },
+  {
+    id: 'TNK-002',
+    registrationNumber: 'REG-TNK-002',
+    plateNumber: 'PHC 456 AB',
+    capacity: '45,000 L',
+    status: 'active',
+    ownerId: 'OWN-001',
+    ownerName: 'GRA Filling Station Ltd',
+    ownerPhone: '+234 802 345 6789',
+    ownerEmail: 'contact@grastation.com',
+  },
+  {
+    id: 'TNK-003',
+    registrationNumber: 'REG-TNK-003',
+    plateNumber: 'PHC 789 CD',
+    capacity: '33,000 L',
+    status: 'active',
+    ownerId: 'OWN-002',
+    ownerName: 'Mile 1 Petroleum Ventures',
+    ownerPhone: '+234 803 456 7890',
+    ownerEmail: 'mile1petro@example.com',
+  },
+  {
+    id: 'TNK-004',
+    registrationNumber: 'REG-TNK-004',
+    plateNumber: 'PHC 101 EF',
+    capacity: '50,000 L',
+    status: 'active',
+    ownerId: 'OWN-003',
+    ownerName: 'Trans Amadi Energy Ltd',
+    ownerPhone: '+234 804 567 8901',
+    ownerEmail: 'info@transamadienergy.com',
+  },
+  {
+    id: 'TNK-005',
+    registrationNumber: 'REG-TNK-005',
+    plateNumber: 'PHC 202 GH',
+    capacity: '33,000 L',
+    status: 'maintenance',
+    ownerId: 'OWN-002',
+    ownerName: 'Mile 1 Petroleum Ventures',
+    ownerPhone: '+234 803 456 7890',
+    ownerEmail: 'mile1petro@example.com',
+  },
+]

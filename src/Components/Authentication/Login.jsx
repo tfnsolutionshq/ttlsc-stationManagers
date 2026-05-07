@@ -36,9 +36,10 @@ function Login() {
       }
 
       const data = await res.json()
-      // Persist token and role
+      // Persist token, role, and email
       localStorage.setItem('auth_token', data?.token || '')
       localStorage.setItem('user_role', data?.user?.role || '')
+      localStorage.setItem('user_email', data?.user?.email || '')
 
       // Redirect to 2FA
       navigate('/2fa')

@@ -22,8 +22,8 @@ function UserManagement() {
       name: 'John Adeyemi',
       email: 'john.a@turboflux.com',
       phone: '+234 800 000 0002',
-      role: 'Driver',
-      permissions: ['View', 'Update Delivery'],
+      role: 'Station Manager',
+      permissions: ['View', 'Manage Outlets'],
       status: 'Active',
       twoFA: false,
     },
@@ -56,7 +56,7 @@ function UserManagement() {
     },
   ])
 
-  const roleOptions = ['All Roles', 'Admin', 'Driver', 'Depot Manager', 'Station Manager', 'Security Officer']
+  const roleOptions = ['All Roles', 'Admin', 'Station Manager', 'Depot Manager', 'Retail Outlet Owner', 'Security Officer']
 
   const filteredUsers = useMemo(() => {
     return users.filter(u => {
@@ -73,9 +73,9 @@ function UserManagement() {
   const renderRoleBadge = (role) => {
     const map = {
       'Admin': 'bg-purple-100 text-purple-700',
-      'Driver': 'bg-green-100 text-green-700',
+      'Station Manager': 'bg-green-100 text-green-700',
       'Depot Manager': 'bg-blue-100 text-blue-700',
-      'Station Manager': 'bg-orange-100 text-orange-700',
+      'Retail Outlet Owner': 'bg-orange-100 text-orange-700',
       'Security Officer': 'bg-red-100 text-red-700',
     }
     const cls = map[role] || 'bg-gray-100 text-gray-700'
